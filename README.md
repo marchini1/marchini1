@@ -16,7 +16,17 @@ i build ai automations, websites, design and systems that help companies sell mo
 
 ### some projects
 
+**websites**
+
 - **[marchini.dev](https://marchini.dev)**: my own site, where companies find me
+- **[elevate](https://elevate-mkt.vercel.app/)**: marketing for restaurants
+- **[bohemio bistrot](https://bohemio-seven.vercel.app/)**: bistro
+- **[kory sushi](https://kory-nu.vercel.app/)**: japanese restaurant
+- **[dona olívia](https://dona-olivia.vercel.app/)**: pizzeria
+- **[da déia bijoux](https://dadeia-bijoux.vercel.app/)**: online jewelry store
+
+**systems**
+
 - **[pizzaria do marani](https://cardapio-domarani.cardapio-domarani.workers.dev)**: online menu and ordering, with a live order panel for the shop
 - **marchini crm**: whatsapp inbox, sales funnel, lead finder and ai replies in one place · *private*
 - **wingman**: translates whatsapp chats with leads and suggests the next reply · *private*
