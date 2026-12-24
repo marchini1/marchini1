@@ -23,4 +23,4 @@ i build ai automations, websites, design and systems that help companies sell mo
 
 ### talk to me
 
-[marchini.dev](https://marchini.dev) · [instagram](https://instagram.com/marchini.dev)
+[contato@marchini.dev](mailto:contato@marchini.dev) · [+55 18 99720-6470](https://wa.me/5518997206470)
